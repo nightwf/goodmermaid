@@ -1,0 +1,10 @@
+{
+  "id": "beautiful-mermaid",
+  "name": "Beautiful Mermaid",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Render beautiful Mermaid diagrams with professional themes in Obsidian",
+  "author": "nightwf",
+  "authorUrl": "https://github.com/nightwf",
+  "isDesktopOnly": false
+}

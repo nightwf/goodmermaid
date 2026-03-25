@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beautiful Mermaid Test</title>
+</head>
+<body>
+  <h1>Beautiful Mermaid Test</h1>
+  <div id="output"></div>
+  <script type="module">
+    // Test beautiful-mermaid
+    async function test() {
+      try {
+        const bm = await import('./node_modules/beautiful-mermaid/dist/index.js');
+        console.log('beautiful-mermaid loaded:', bm);
+
+        const svg = bm.renderMermaidSVG('graph TD\n  A --> B --> C');
+        document.getElementById('output').innerHTML = svg;
+        console.log('SVG rendered successfully');
+      } catch (error) {
+        console.error('Error:', error);
+        document.getElementById('output').textContent = 'Error: ' + error.message;
+      }
+    }
+    test();
+  </script>
+</body>
+</html>
